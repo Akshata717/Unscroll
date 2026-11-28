@@ -48,7 +48,7 @@ function update() {
         const card = document.createElement("div");
         card.style.cssText = `
         background: #728E6D;
-        padding: 40px 48px;
+        padding: 40px 58px;
         border-radius: 16px;
         border: 1px solid #728E6D;
         box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);

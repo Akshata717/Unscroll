@@ -9,6 +9,7 @@ function update() {
 
         const screen = document.createElement("div");
         screen.id = "unscroll-block"
+
         screen.innerHTML = `
             <h1>Unscroll.</h1>
             <h2>Not this time.</h2>
@@ -51,8 +52,8 @@ function update() {
     }
 }
 
-chrome.storage.local.get({ youtubeEnabled: true }, (result) => {
-    enabled = result.youtubeEnabled;
+chrome.storage.local.get({ instagramEnabled: true }, (result) => {
+    enabled = result.instagramEnabled;
     update();
 });
 

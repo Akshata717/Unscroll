@@ -1,6 +1,8 @@
 # Unscroll
 
-Stay connected, not constantly scrolling. Unscroll is a Chrome extension that blocks short-form video on YouTube, Instagram, and TikTok, so you can still use the sites without getting pulled into endless feeds.
+Stay connected, not constantly scrolling...
+
+Unscroll is a Chrome extension that blocks short-form video on YouTube, Instagram, and TikTok, so you can still use the sites without getting pulled into endless feeds.
 
 
 
@@ -44,6 +46,18 @@ Stay connected, not constantly scrolling. Unscroll is a Chrome extension that bl
 **Instagram is a single-page app.** Clicking from the feed to Reels doesn't reload the page, and Instagram has no navigation event to listen for, so the script wouldn't run when navigating. I fixed it by matching the whole site in the manifest and checking `location.pathname` on a short interval.
 
 **Host-site CSS leaked into the overlay.** TikTok and Instagram's global styles changed the heading sizes, line heights, fonts, and box sizing of my block screen. I fixed it by setting those properties explicitly as inline styles on every element, so the overlay looks the same on all three sites.
+
+## Why I Built This
+
+Quitting social media isn't as easy as it sounds. As much as I wanted to spend less time scrolling, social media was still where I kept up with friends, stayed informed about campus events, participated in group chats, and saw little moments from the lives of people I cared about.
+
+I did not necessarily want to disconnect from these things. I wanted to disconnect from the endless scrolling that came with them.
+
+I found myself losing time to short-form content and noticed how it was affecting my attention span, focus, and energy. I wanted to find a middle ground: a way to stay connected without getting pulled into hours of mindless scrolling.
+
+That's why I built **Unscroll**, a browser extension that blocks short-form video feeds while keeping the rest of social media accessible.
+
+Unscroll started as a personal solution to a problem I was experiencing, and has since become something I use every day.
 
 ## Roadmap
 - [ ] Publish to the Chrome Web Store

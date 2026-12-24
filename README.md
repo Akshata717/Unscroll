@@ -4,7 +4,9 @@ Stay connected, not constantly scrolling. Unscroll is a Chrome extension that bl
 
 
 
-https://github.com/user-attachments/assets/b99698ba-af23-4044-b6f4-ec8be47d7387
+
+
+
 
 
 

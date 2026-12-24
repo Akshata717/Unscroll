@@ -5,6 +5,7 @@ Stay connected, not constantly scrolling. Unscroll is a Chrome extension that bl
 
 
 
+<img width="800" height="475" alt="ScreenRecording2026-12-23211419-ezgif com-optimize" src="https://github.com/user-attachments/assets/dc7319bd-4a07-49cc-9ec6-ef3b6a74b856" />
 
 
 

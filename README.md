@@ -21,7 +21,7 @@ Stay connected, not constantly scrolling. Unscroll is a Chrome extension that bl
 
 ## Install
 
-1. Clone this repo: `git clone https://github.com/[your-username]/unscroll.git`
+1. Clone this repo: `git clone https://github.com/Akshata717/unscroll.git`
 2. Open `chrome://extensions` in Chrome
 3. Turn on **Developer mode** (top right)
 4. Click **Load unpacked** and select the `unscroll` folder

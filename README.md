@@ -46,10 +46,6 @@ Stay connected, not constantly scrolling. Unscroll is a Chrome extension that bl
 **Host-site CSS leaked into the overlay.** TikTok and Instagram's global styles changed the heading sizes, line heights, fonts, and box sizing of my block screen. I fixed it by setting those properties explicitly as inline styles on every element, so the overlay looks the same on all three sites.
 
 ## Roadmap
-
-- [ ] Daily time budget: allow a set amount of short-form time per day before blocking
-- [ ] Move the duplicated overlay code into a shared file
-- [ ] Add tests
 - [ ] Publish to the Chrome Web Store
 
 ## Tech

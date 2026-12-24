@@ -59,12 +59,12 @@ That's why I built **Unscroll**, a browser extension that blocks short-form vide
 
 Unscroll started as a personal solution to a problem I was experiencing, and has since become something I use every day.
 
-## Roadmap
-- [ ] Publish to the Chrome Web Store
-
 ## Tech
 
 JavaScript, HTML/CSS, Chrome Extension APIs, Manifest V3
+
+## Roadmap
+- [ ] Publish to the Chrome Web Store
 
 ## License
 
